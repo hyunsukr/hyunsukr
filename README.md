@@ -1,35 +1,30 @@
-![alt text](/assets/banner.png)
+![Max Ryoo's profile banner](/assets/banner.png)
 
 
 ## Hyun Suk (Max) Ryoo - @hyunsukr
 
-Hi there 👋 I'm Max Ryoo! 
+Hi there 👋 I'm Max Ryoo!
 
-I graduated 🎓 from the University of Virginia with a Bachelors in Computer Science and Statistics. Currently I'm also purising 🧑🏼‍🎓 a Masters of Data Science at the University of Virginia as well.  🔶 WaHooWa 🔷!
+I work at **Google**, and I previously worked at Microsoft.
 
-Currently I'm a Software Developer at Microsoft. 
+I studied Computer Science, Statistics, and Data Science at the University of Virginia. 🔶 WaHooWa 🔷
 
-I also do many side projects on the side for fun and parttake in various research activities that result in software development. Check out my latest major live project, CLASS Analytics!
-
-
-## Class Analytics
-
-Class Analytics is a Learning Analytics Platform that has a built in Learning Management System and utilizes Automatic Item Generation for instructors to create flexible and unqiue questions for student's learning progression. The site also provides learning analytics metrics to help professors correctly analyze their materials and student's progression in their courses.
-
-[Class Analytics Live Site](https://class-analytics.com/home)
-
-CLASS Analytics currently is supporting three univerisities, one highschool, and maintains a development server. 
+I enjoy building side projects and exploring research through software development. Check out CLASS Analytics below!
 
 
-## Personal Web Site / Blog
-Feel free to check out my personal site for more information about me. [Personal Website](https://hyunsuk-ryoo.com/)
+## CLASS Analytics
 
-In the personal site you can also find a blog section, which has more information about the projects / research I am partaking in. [Personal Blog](https://hyunsuk-ryoo.com/blog/main)
+CLASS Analytics is a learning analytics platform with a built-in learning management system. It uses automatic item generation to help instructors create flexible questions and provides metrics to help them analyze course materials and student progress.
+
+[CLASS Analytics](https://class-analytics.com/home)
+
+## Personal Website / Blog
+Visit my [personal website](https://hyunsuk-ryoo.com/) and [blog](https://hyunsuk-ryoo.com/blog/main) for more about my projects and research.
 
 
 
 ## 🛠️ Skills 
-### Cerfificates
+### Certificates
 ![](https://img.shields.io/static/v1?message=AWS%20Solutions%20Architect%20Associate%20-%20SAA-CO2&logo=amazon-aws&labelColor=5c5c5c&color=2bbc8a&logoColor=white&label=%20)
 
 ### Front-End
@@ -75,7 +70,7 @@ In the personal site you can also find a blog section, which has more informatio
 
 ### Database
 ![](https://img.shields.io/static/v1?message=Neptune&color=grey&logoColor=white&label=%20)
-![](https://img.shields.io/static/v1?message=DyanmoDB&color=grey&logoColor=white&label=%20)
+![](https://img.shields.io/static/v1?message=DynamoDB&color=grey&logoColor=white&label=%20)
 ![](https://img.shields.io/static/v1?message=PostgreSQL&logo=postgresql&labelColor=5c5c5c&color=2bbc8a&logoColor=white&label=%20)
 ![](https://img.shields.io/static/v1?message=MongoDB&logo=mongodb&labelColor=5c5c5c&color=2bbc8a&logoColor=white&label=%20)
 ![](https://img.shields.io/static/v1?message=Microsoft%20SQL%20Server&logo=microsoft-sql-server&labelColor=5c5c5c&color=2bbc8a&logoColor=white&label=%20)
